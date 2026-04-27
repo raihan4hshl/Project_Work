@@ -1,0 +1,28 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.18399",
+   "Default View_TopLeft":"-354,-250",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_clk_100MHz -pg 1 -lvl 0 -x -130 -y -100 -defaultsOSRD
+preplace port port-id_reset_rtl_0 -pg 1 -lvl 0 -x -130 -y -130 -defaultsOSRD
+preplace port port-id_uart_txd -pg 1 -lvl 3 -x 740 -y -30 -defaultsOSRD
+preplace port port-id_uart_rxd -pg 1 -lvl 0 -x -130 -y -190 -defaultsOSRD
+preplace inst neorv32_vivado_ip_0 -pg 1 -lvl 2 -x 580 -y 50 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 90 -y -110 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 90 -y 40 -defaultsOSRD
+preplace netloc clk_100MHz_1 1 0 1 NJ -100
+preplace netloc reset_rtl_0_1 1 0 1 -110J -130n
+preplace netloc neorv32_vivado_ip_0_ocd_resetn 1 0 3 -90 -240 NJ -240 720
+preplace netloc clk_wiz_0_clk_out1 1 0 2 -80 -180 260
+preplace netloc neorv32_vivado_ip_0_uart0_txd_o 1 2 1 N -30
+preplace netloc uart0_rxd_i_0_1 1 0 2 NJ -190 270J
+levelinfo -pg 1 -130 90 580 740
+pagesize -pg 1 -db -bbox -sgen -270 -410 880 580
+"
+}
+{
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"1"
+}
